@@ -1,0 +1,17 @@
+test_arrival_and_finish (test_scheduler.CoreTests.test_arrival_and_finish) ... ok
+test_idle_machine_stall (test_scheduler.CoreTests.test_idle_machine_stall) ... ok
+test_invalid_inputs (test_scheduler.CoreTests.test_invalid_inputs) ... ok
+test_machine_counts (test_scheduler.CoreTests.test_machine_counts) ... ok
+test_many_batches (test_scheduler.CoreTests.test_many_batches) ... ok
+test_oversized (test_scheduler.CoreTests.test_oversized) ... ok
+test_skipped_completion (test_scheduler.CoreTests.test_skipped_completion) ... ok
+test_three_strategies (test_scheduler.CoreTests.test_three_strategies) ... ok
+test_tie_by_id (test_scheduler.CoreTests.test_tie_by_id) ... ok
+test_baseline_zero (test_scheduler.StatisticsTests.test_baseline_zero) ... ok
+test_manual_records (test_scheduler.StatisticsTests.test_manual_records) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.566s
+
+OK
+501 simultaneous batches, FIFO: 0.141 s

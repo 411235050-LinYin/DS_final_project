@@ -1,0 +1,4 @@
+batch_id,weight_kg,moisture_in,moisture_target,arrival_time,safe_wait_limit
+A,1000,16.5,14.5,0,100
+B,1000,18.5,14.5,0,200
+C,1000,15.5,14.5,0,1

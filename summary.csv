@@ -1,0 +1,4 @@
+﻿valid,reason,completed,unfinished,mean_wait,max_wait,finish,late_count,late_pct,total_overdue,max_overdue,strategy,oversized,mean_wait_gain_pct,max_wait_gain_pct,late_count_gain_pct
+True,,3,0,63.333333333333336,140,170,1,33.333333333333336,139,139,FIFO,0,0.0,0.0,0.0
+True,,3,0,76.66666666666667,140,170,1,33.333333333333336,139,139,HIGH_MOISTURE,0,-21.05263157894737,0.0,0.0
+True,,3,0,50,120,170,1,33.333333333333336,20,20,URGENCY,0,21.05263157894737,14.285714285714286,0.0
